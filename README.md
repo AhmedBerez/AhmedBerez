@@ -6,11 +6,15 @@ I'm open to software engineering opportunities, internships, freelance projects,
 
 ## Skills
 
-- **Languages:** Python, Java, JavaScript, SQL
+- **Languages:** Python, Java, JavaScript, SQL, PowerShell, C#
 - **Frontend:** HTML, CSS
 - **Currently learning:** Backend development and cloud
 
-## Projects
+## Selected work
+
+### [Jarvis Pilot](https://github.com/AhmedBerez/JarvisPilot)
+
+An open-source, local-first voice assistant for Windows, built primarily with Python. It uses local language models through Ollama and can handle voice commands, Windows controls, and optional integrations.
 
 ### [Slapz](https://slapz-store.vercel.app/)
 
@@ -20,7 +24,7 @@ A sticker-shop prototype built with HTML, CSS, and JavaScript.
 
 ### [Banking application](https://github.com/malekkacem2506-prog/gestion-banque)
 
-Collaborated on a Java and MySQL banking application with both Swing and web interfaces.
+Collaborated on a Java and MySQL banking application with Swing desktop and web interfaces. The project includes shared service and data-access layers, automated tests, and Docker deployment.
 
 ## Certifications
 
